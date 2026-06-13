@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Modern Multi Step Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>Registration Form</h1>
+
+            <p class="subtitle">
+                Create your account in three easy steps
+            </p>
+
+            <!-- Progress Bar -->
+
+            <div class="progress-container">
+
+                <div class="progress" id="progress"></div>
+
+                <div class="circle active">
+                    1
+                </div>
+
+                <div class="circle">
+                    2
+                </div>
+
+                <div class="circle">
+                    3
+                </div>
+
+            </div>
+
+            <!-- FORM -->
+
+            <form id="registrationForm">
+
+                <!-- STEP 1 -->
+
+                <div class="form-step active">
+
+                    <h2>Personal Information</h2>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Full Name">
+
+                    </div>
+
+                    <small id="nameError"></small>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-calendar"></i>
+
+                        <input
+                            type="number"
+                            id="age"
+                            placeholder="Age">
+
+                    </div>
+
+                    <small id="ageError"></small>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input
+                            type="text"
+                            id="phone"
+                            placeholder="03XXXXXXXXX">
+
+                    </div>
+
+                    <small id="phoneError"></small>
+
+                    <div class="btn-group">
+
+                        <button
+                            type="button"
+                            id="next1">
+
+                            Next
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- STEP 2 -->
+
+                <div class="form-step">
+
+                    <h2>Account Details</h2>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Email">
+
+                    </div>
+
+                    <small id="emailError"></small>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Password">
+
+                    </div>
+
+                    <div class="strength">
+
+                        <div id="strengthBar"></div>
+
+                    </div>
+
+                    <span id="strengthText">
+                        Password Strength
+                    </span>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-key"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            placeholder="Confirm Password">
+
+                    </div>
+
+                    <small id="passwordError"></small>
+
+                    <div class="btn-group">
+
+                        <button
+                            type="button"
+                            id="back1">
+
+                            Back
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="next2">
+
+                            Next
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- STEP 3 -->
+
+                <div class="form-step">
+
+                    <h2>Confirmation</h2>
+
+                    <div class="summary">
+
+                        <p>
+                            <strong>Name:</strong>
+                            <span id="showName"></span>
+                        </p>
+
+                        <p>
+                            <strong>Age:</strong>
+                            <span id="showAge"></span>
+                        </p>
+
+                        <p>
+                            <strong>Phone:</strong>
+                            <span id="showPhone"></span>
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            <span id="showEmail"></span>
+                        </p>
+
+                    </div>
+
+                    <div class="btn-group">
+
+                        <button
+                            type="button"
+                            id="back2">
+
+                            Back
+
+                        </button>
+
+                        <button
+                            type="submit">
+
+                            Submit
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Saved Data -->
+
+    <div class="table-section">
+
+        <h2>Saved Users</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tableData">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Success Popup -->
+
+    <div class="popup" id="popup">
+
+        <div class="popup-box">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h2>
+                Registration Successful
+            </h2>
+
+            <p>
+                Your data has been saved.
+            </p>
+
+            <button id="closePopup">
+
+                OK
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
